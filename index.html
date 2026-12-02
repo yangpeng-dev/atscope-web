@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- interactive-widget: the on-screen keyboard overlays the page instead
+     of shrinking it, so focusing Filter on a phone held upright does not
+     flip the layout to its landscape form (styles.css). -->
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-visual">
+<meta name="color-scheme" content="light dark">
+<!-- Browser top bar color (iOS / Android status bar area): the page's
+     top zone, kept in sync by App.tsx; these are the welcome-page canvas
+     colors until it runs. Without it Safari tints from the manifest's
+     brand green. -->
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+<title>ATScope</title>
+<link rel="icon" type="image/svg+xml" href="/atscope-web/icon.svg">
+<link rel="apple-touch-icon" href="/atscope-web/icon-256.png">
+  <script type="module" crossorigin src="/atscope-web/assets/index-C_ZYGzji.js"></script>
+  <link rel="stylesheet" crossorigin href="/atscope-web/assets/index-eI0_Majf.css">
+<link rel="manifest" href="/atscope-web/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/atscope-web/registerSW.js"></script></head>
+<body>
+<div id="root"></div>
+</body>
+</html>
